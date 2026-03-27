@@ -1,0 +1,31 @@
+# Step 1: Fill the memory to create a baseline
+ALLOC A 50
+ALLOC B 30
+ALLOC C 50
+ALLOC D 30
+ALLOC E 50
+ALLOC F 46
+
+# Step 2: Create holes of varying sizes
+FREE B
+FREE D
+
+# Step 3: Test Fit Strategies
+# Best Fit should take the 30MB hole (B or D)
+# Worst Fit will take the 30MB hole but if a larger one existed, it would pick that.
+ALLOC G 25
+
+# Step 4: Create a "Tiny Hole" scenario
+FREE A
+ALLOC H 48
+# This leaves a 2MB hole where A used to be.
+
+# Step 5: The "Breaking Point"
+# Free a large chunk to create a medium hole
+FREE E
+# Now we have holes of roughly 2MB, 5MB, 30MB, and 50MB.
+
+# Step 6: Large allocation to see who fails
+ALLOC I 45
+ALLOC J 20
+ALLOC K 60
