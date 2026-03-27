@@ -1,6 +1,6 @@
 # Memory Allocation and Management Simulator
 
-## 📌 Overview
+## Overview
 This project simulates **contiguous memory allocation** using a **linked list** data structure. It shows how an operating system manages physical memory, handles process requests, and deals with fragmentation.
 
 The system simulates a fixed physical memory space (256 MB) and assigns free holes to incoming processes using different allocation strategies. It also handles the logic for process termination, where contiguous holes are merged into a single larger hole to reduce fragmentation.
@@ -13,14 +13,14 @@ The simulator supports the following allocation strategies:
 
 ---
 
-## 📁 Files
+## Files
 * `memory_manager_simulator.py`: The main simulation program containing the Memory Manager logic.
 * `workload.txt`: Input file containing allocation (`ALLOC`) and termination (`FREE`) commands.
 * `output/`: Directory containing generated logs and comparison results.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### 1. Run ALL algorithms (Recommended)
 This will execute the simulation for all four strategies and create a comparison report.
@@ -28,11 +28,6 @@ This will execute the simulation for all four strategies and create a comparison
 ```bash
 python memory_manager_simulator.py --algorithm all --input workload.txt
 ```
-
-👉 This single command will:
-- run all four allocation algorithms
-- generate individual log files
-- create a comparison summary
 
 ---
 
@@ -49,7 +44,7 @@ You can replace `first_fit` with:
 
 ---
 
-## 📊 Output
+## Output
 
 After running the program, check the `output/` folder:
 
@@ -71,7 +66,7 @@ Each log file contains:
 
 ---
 
-## 👤 Author
+## Author
 
 **Ravan Mehraliyev**  
 Principles of Operating Systems  
